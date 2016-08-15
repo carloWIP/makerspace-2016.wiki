@@ -1,7 +1,7 @@
 Got your maker badge kit? Let's get started!
 
 **1. Make a Path With Copper**  
-Take the shorter piece of copper tape, peel o  the backing, and trace from the square on the front over the top to the other side, along the gray line.
+Take the shorter piece of copper tape, peel off the backing, and trace from the square on the front over the top to the other side, along the gray line.
 Now take the longer piece, peel o  the backing, and trace from the circle on the back around the side of the card. You’ll need to make some turns, so either fold the tape, or cut/tear it and stick the pieces together (the adhesive is conductive too!).
 Make 2 turns, then tear the tape when you get to the LED position, then start again on the other side, making 2 turns again back to the square.
 
