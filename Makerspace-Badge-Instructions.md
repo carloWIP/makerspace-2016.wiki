@@ -25,7 +25,7 @@ Now take the longer piece, peel off the backing, and trace from the circle on th
 
 Make 2 turns, then tear the tape when you get to the LED position, then start again on the other side, making 2 turns again back to the square.
 
-![](http://wip.org/badges/badge6.jpg)
+![](http://wip.org/badges/badge.jpg)
 
 **2. Fold the Card Over**  
 Fold the top of the card at the dotted line, towards the back (the side with the circle).
