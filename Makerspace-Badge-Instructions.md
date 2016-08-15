@@ -17,9 +17,14 @@ Your kit should have all the parts shown above:
 
 Take the shorter piece of copper tape, peel off the backing, and trace from the square on the front over the top to the other side, along the gray line.
 
+![](http://wip.org/badges/badge4.jpg)
 
 Now take the longer piece, peel off the backing, and trace from the circle on the back around the side of the card. You’ll need to make some turns, so either fold the tape, or cut/tear it and stick the pieces together (the adhesive is conductive too!).
+
+![](http://wip.org/badges/badge5.jpg)
 Make 2 turns, then tear the tape when you get to the LED position, then start again on the other side, making 2 turns again back to the square.
+
+![](http://wip.org/badges/badge6.jpg)
 
 **2. Fold the Card Over**  
 Fold the top of the card at the dotted line, towards the back (the side with the circle).
