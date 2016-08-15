@@ -1,6 +1,7 @@
 Got your maker badge kit? Let's get started!
 
 **0. Make sure you've got all the pieces**  
+![](http://wip.org/badges/badge1.jpg)
 Your kit should have all the parts shown above:
 * 2 pieces of copper foil tape - one short and one long
 * Battery
