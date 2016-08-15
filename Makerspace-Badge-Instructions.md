@@ -1,5 +1,15 @@
 Got your maker badge kit? Let's get started!
 
+**0. Make sure you've got all the pieces**  
+Your kit should have all the parts shown above:
+* 2 pieces of copper foil tape - one short and one long
+* Battery
+* LED
+* Binder clip
+* 4 round stickers on a sheet
+* Circuit card
+* The Future Is What You Make cover
+
 **1. Make a Path With Copper**  
 Take the shorter piece of copper tape, peel off the backing, and trace from the square on the front over the top to the other side, along the gray line.
 Now take the longer piece, peel o  the backing, and trace from the circle on the back around the side of the card. You’ll need to make some turns, so either fold the tape, or cut/tear it and stick the pieces together (the adhesive is conductive too!).
