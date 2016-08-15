@@ -2,6 +2,7 @@ Got your maker badge kit? Let's get started!
 
 **0. Make sure you've got all the pieces**  
 ![](http://wip.org/badges/badge1.jpg)
+
 Your kit should have all the parts shown above:
 * 2 pieces of copper foil tape - one short and one long
 * Battery
@@ -11,9 +12,13 @@ Your kit should have all the parts shown above:
 * Circuit card
 * The Future Is What You Make cover
 
-**1. Make a Path With Copper**  
+**1. Make a Path With Copper** 
+![](http://wip.org/badges/badge2.jpg)  ![](http://wip.org/badges/badge2.jpg)
+
 Take the shorter piece of copper tape, peel off the backing, and trace from the square on the front over the top to the other side, along the gray line.
-Now take the longer piece, peel o  the backing, and trace from the circle on the back around the side of the card. You’ll need to make some turns, so either fold the tape, or cut/tear it and stick the pieces together (the adhesive is conductive too!).
+
+
+Now take the longer piece, peel off the backing, and trace from the circle on the back around the side of the card. You’ll need to make some turns, so either fold the tape, or cut/tear it and stick the pieces together (the adhesive is conductive too!).
 Make 2 turns, then tear the tape when you get to the LED position, then start again on the other side, making 2 turns again back to the square.
 
 **2. Fold the Card Over**  
