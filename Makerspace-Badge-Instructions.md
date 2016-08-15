@@ -28,17 +28,31 @@ Make 2 turns, then tear the tape when you get to the LED position, then start ag
 ![](http://wip.org/badges/badge6b.jpg)
 
 **2. Fold the Card Over**  
+![](http://wip.org/badges/badge7.jpg)
+
 Fold the top of the card at the dotted line, towards the back (the side with the circle).
 
 **3. Prepare and Attach the LED**  
-Take the LED and bend the legs out  at to each side. Note which leg is longer - this is the positive side. Now make two 90-degree bends in the legs so they will follow the path of the foil.
-Take two of the stickers, and attach the LED legs to the foil (see 3), putting the positive and nega- tive legs on the correct sides.
+![](http://wip.org/badges/badge8.jpg)  
+Take the LED and bend the legs out  at to each side. Note which leg is longer - this is the positive side. 
+
+![](http://wip.org/badges/badge9.jpg)  
+Now make two 90-degree bends in the legs so they will follow the path of the foil.
+
+![](http://wip.org/badges/badge10.jpg)
+Take two of the stickers, and attach the LED legs to the foil (see 3), putting the positive and negative legs on the correct sides.
 
 **4. Add the Battery and Clip “Switch”**  
-Take the coin battery and place it on the circle
-on the back side of the card, with the negative side down (4a). Fold over the card, then put on the binder clip so it’s touching the foil on both sides (4b). If your connections are good, your LED should light up!
+![](http://wip.org/badges/badge11.jpg)  
+Take the coin battery and place it on the circle on the back side of the card, with the negative side down (4a). 
+
+![](http://wip.org/badges/badge12.jpg)  
+Fold over the card, then put on the binder clip so it’s touching the foil on both sides (4b). If your connections are good, your LED should light up!
 
 **5. Attach the Cover**  
-Grab the remaining two round stickers and the “The Future Is What You Make” cover. Fold the cover along the dotted gray lines, then using the stickers, attach it to the back of the card so it cov- ers the LED and glows.
+![](http://wip.org/badges/badge13.jpg)
+
+Grab the remaining two round stickers and the “The Future Is What You Make” cover. Fold the cover along the dotted gray lines, then using the stickers, attach it to the back of the card so it covers the LED and glows.
 Now attach the clip to your lanyard or your bag, and you’re done!
 
+![](http://wip.org/badges/badge14.jpg)
