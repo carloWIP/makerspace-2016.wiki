@@ -12,7 +12,7 @@ Your kit should have all the parts shown above:
 * Circuit card
 * The Future Is What You Make cover
 
-**1. Make a Path With Copper** 
+**1. Make a Path With Copper**  
 ![](http://wip.org/badges/badge2.jpg)  ![](http://wip.org/badges/badge2.jpg)
 
 Take the shorter piece of copper tape, peel off the backing, and trace from the square on the front over the top to the other side, along the gray line.
